@@ -19,7 +19,7 @@ html {
 
 body {
     background: var(--bg);
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Noto Serif Makasar', serif;
     color: var(--text);
     overflow-x: hidden;
 }
@@ -83,7 +83,7 @@ button {
 }
 
 .names {
-    font-family: 'Great Vibes', cursive;
+    font-family: 'Fleur De Leah', cursive;
     font-size: clamp(4rem, 10vw, 7rem);
     color: var(--purple);
     line-height: .9;
@@ -177,14 +177,14 @@ button {
 }
 
 .letter-small {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Noto Serif Makasar', serif;
     font-size: .65rem;
     letter-spacing: 3px;
     color: var(--gold);
 }
 
 .letter h2 {
-    font-family: 'Great Vibes', cursive;
+    font-family: 'Fleur De Leah', cursive;
     font-size: 2.2rem;
     font-weight: 400;
     color: var(--purple);
@@ -205,14 +205,14 @@ button {
 }
 
 .letter-names {
-    font-family: 'Great Vibes', cursive;
+    font-family: 'Fleur De Leah', cursive;
     color: var(--purple);
     font-size: 1.8rem;
     margin-top: 12px;
 }
 
 .letter-date {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Noto Serif Makasar', serif;
     font-size: .7rem;
     letter-spacing: 2px;
     margin-top: 8px;
@@ -303,7 +303,7 @@ button {
     justify-content: center;
     align-items: center;
     color: #f8eac8;
-    font-family: 'Playfair Display', serif;
+    font-family: 'Noto Serif Makasar', serif;
     font-size: 1.2rem;
     font-weight: bold;
     letter-spacing: 1px;
@@ -399,13 +399,13 @@ button {
 }
 
 .photo-subtitle {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Noto Serif Makasar', serif;
     font-size: .8rem;
     letter-spacing: 4px;
 }
 
 .photo-content h1 {
-    font-family: 'Great Vibes', cursive;
+    font-family: 'Fleur De Leah', cursive;
     font-size: clamp(3.5rem, 9vw, 6rem);
     font-weight: 400;
     line-height: 1.1;
@@ -540,14 +540,14 @@ button {
 }
 
 .cover-subtitle {
-    font-family: 'Playfair Display',serif;
+    font-family: 'Noto Serif Makasar',serif;
     color: var(--gold);
     font-size: .8rem;
     letter-spacing: 4px;
 }
 
 .paper-cover h1 {
-    font-family: 'Great Vibes',cursive;
+    font-family: 'Fleur De Leah',cursive;
     color: var(--purple);
     font-size: 5rem;
     line-height: 1;
@@ -570,7 +570,7 @@ button {
 ========================= */
 
 .paper-section h2 {
-    font-family: 'Playfair Display',serif;
+    font-family: 'Noto Serif Makasar',serif;
     color: var(--purple);
     font-size: 2.5rem;
     margin-bottom: 20px;
@@ -578,7 +578,7 @@ button {
 }
 
 .paper-section h3 {
-    font-family: 'Playfair Display',serif;
+    font-family: 'Noto Serif Makasar',serif;
     font-weight: 400;
     font-size: 1.5rem;
     margin-bottom: 10px;
@@ -692,7 +692,7 @@ button {
 }
 
 .final-names {
-    font-family: 'Great Vibes', cursive;
+    font-family: 'Fleur De Leah', cursive;
     font-size: 2.8rem;
     color: var(--purple);
     margin-top: 20px;
