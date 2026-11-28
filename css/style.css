@@ -915,3 +915,245 @@ button {
         transition-duration: .01ms !important;
     }
 }
+
+/* =========================
+   AJUSTES DE TEXTO
+   Se conservan intactos los elementos visuales y las animaciones.
+========================= */
+
+/* Texto general */
+body {
+    font-size: 18px;
+    line-height: 1.6;
+    text-rendering: optimizeLegibility;
+}
+
+/* Portada */
+.names {
+    font-size: clamp(3.8rem, 9vw, 6.5rem);
+    line-height: 1.05;
+    letter-spacing: 1px;
+}
+
+.date {
+    font-size: clamp(1.25rem, 2.5vw, 1.7rem);
+    line-height: 1.4;
+    letter-spacing: 1px;
+}
+
+.instruction {
+    font-size: clamp(1rem, 2vw, 1.15rem);
+    line-height: 1.5;
+}
+
+/* Texto de la carta */
+.letter-small {
+    font-size: .72rem;
+    line-height: 1.5;
+    letter-spacing: 2.5px;
+}
+
+.letter h2 {
+    font-size: clamp(1.9rem, 4vw, 2.3rem);
+    line-height: 1.15;
+}
+
+.letter p {
+    font-size: clamp(.95rem, 2vw, 1.08rem);
+    line-height: 1.55;
+}
+
+.letter-names {
+    font-size: clamp(1.6rem, 3.5vw, 1.9rem);
+    line-height: 1.2;
+}
+
+.letter-date {
+    font-size: .75rem;
+    line-height: 1.5;
+    letter-spacing: 1.8px;
+}
+
+/* Pantalla de fotografía */
+.photo-subtitle {
+    font-size: clamp(.7rem, 1.5vw, .85rem);
+    line-height: 1.6;
+    letter-spacing: 3px;
+}
+
+.photo-content h1 {
+    font-size: clamp(3.2rem, 8vw, 5.8rem);
+    line-height: 1.15;
+}
+
+.photo-content p {
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    line-height: 1.6;
+}
+
+.invitation-button {
+    font-size: clamp(1rem, 2vw, 1.1rem);
+    letter-spacing: .3px;
+}
+
+/* Texto de la invitación */
+.cover-subtitle {
+    font-size: .85rem;
+    line-height: 1.6;
+    letter-spacing: 3.5px;
+}
+
+.paper-cover h1 {
+    font-size: clamp(3.5rem, 8vw, 5rem);
+    line-height: 1.12;
+}
+
+.paper-cover .and {
+    font-size: clamp(2.8rem, 6vw, 4rem);
+    line-height: 1.1;
+}
+
+.paper-cover p {
+    font-size: clamp(1.15rem, 2.5vw, 1.45rem);
+    line-height: 1.6;
+}
+
+.paper-section h2 {
+    font-size: clamp(1.9rem, 4vw, 2.45rem);
+    line-height: 1.25;
+}
+
+.paper-section h3 {
+    font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+    line-height: 1.35;
+}
+
+.paper-section p {
+    font-size: clamp(1.05rem, 2.2vw, 1.22rem);
+    line-height: 1.75;
+}
+
+/* Cuenta regresiva */
+.time-card span {
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
+}
+
+.time-card small {
+    font-size: .78rem;
+    line-height: 1.4;
+    letter-spacing: 1.5px;
+}
+
+/* Botones y despedida */
+.btn {
+    font-size: 1.05rem;
+    line-height: 1.4;
+    letter-spacing: .2px;
+}
+
+.final-heart {
+    line-height: 1.2;
+}
+
+.final-names {
+    font-size: clamp(2.3rem, 5vw, 2.8rem);
+    line-height: 1.2;
+}
+
+/* Ajustes tipográficos para celulares */
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+        line-height: 1.55;
+    }
+
+    .names {
+        font-size: clamp(3.2rem, 12vw, 4rem);
+        line-height: 1.08;
+    }
+
+    .date {
+        font-size: 1.2rem;
+    }
+
+    .instruction {
+        font-size: .98rem;
+        line-height: 1.5;
+    }
+
+    .letter h2 {
+        font-size: 1.65rem;
+    }
+
+    .letter p {
+        font-size: .88rem;
+        line-height: 1.45;
+    }
+
+    .letter-names {
+        font-size: 1.45rem;
+    }
+
+    .photo-subtitle {
+        font-size: .68rem;
+        letter-spacing: 1.8px;
+    }
+
+    .photo-content h1 {
+        font-size: clamp(3rem, 11vw, 4rem);
+        line-height: 1.15;
+    }
+
+    .photo-content p {
+        font-size: 1.1rem;
+    }
+
+    .paper-cover h1 {
+        font-size: clamp(3rem, 11vw, 3.8rem);
+    }
+
+    .paper-section h2 {
+        font-size: 1.9rem;
+    }
+
+    .paper-section h3 {
+        font-size: 1.3rem;
+    }
+
+    .paper-section p {
+        font-size: 1.05rem;
+        line-height: 1.65;
+    }
+
+    .time-card span {
+        font-size: 2rem;
+    }
+
+    .time-card small {
+        font-size: .68rem;
+        letter-spacing: 1px;
+    }
+}
+
+@media (max-width: 380px) {
+    .names {
+        font-size: 3.1rem;
+    }
+
+    .letter h2 {
+        font-size: 1.5rem;
+    }
+
+    .letter p {
+        font-size: .82rem;
+    }
+
+    .paper-section h2 {
+        font-size: 1.7rem;
+    }
+
+    .paper-section p {
+        font-size: .98rem;
+    }
+}
